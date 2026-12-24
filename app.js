@@ -16,3 +16,6 @@ $$('.v').forEach(b=>b.addEventListener('click',()=>{const v=b.querySelector('vid
 (()=>{const h=document.documentElement,b=document.getElementById('theme'),m=document.querySelector('meta[name=theme-color]');
 const paint=()=>{const on=h.dataset.theme==='dark';b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Activer le mode clair':'Activer le mode sombre');m.content=on?'#0b111d':'#f6f7f9'};
 b.addEventListener('click',()=>{const t=h.dataset.theme==='dark'?'light':'dark';h.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}paint()});paint()})();
+
+(()=>{const d=document.createElement('dialog');d.className='zoom';d.innerHTML='<img alt="">';document.body.append(d);const i=d.firstChild;
+d.addEventListener('click',()=>d.close());document.querySelectorAll('.ds .d img').forEach(m=>m.parentNode.addEventListener('click',()=>{i.src=m.src;i.alt=m.alt;d.showModal()}))})();
