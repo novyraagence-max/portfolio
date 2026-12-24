@@ -44,3 +44,9 @@ ol{list-style:none;margin-top:6px}.how li{align-items:flex-start;padding:12px 0}
 .ds img{display:block;width:100%;height:auto}
 .zoom{position:fixed;inset:0;margin:auto;border:0;padding:0;background:none;max-width:94vw;max-height:92vh;overflow:auto;border-radius:12px}
 .zoom::backdrop{background:#050914e6}.zoom img{display:block;max-width:94vw;height:auto}
+.tg{--c:#1d4ed8;--bg:#e4ecff;margin:0 0 28px;padding:10px 10px 4px;border-radius:26px;background:var(--bg);border:2px solid var(--c)}
+.tg.t2{--c:#c2410c;--bg:#ffedd9}.tg.t3{--c:#7c3aed;--bg:#efe6ff}.tg.t4{--c:#047857;--bg:#dcf5e9}
+.tg header{display:flex;align-items:center;gap:12px;background:var(--c);color:#fff;border-radius:18px;padding:14px 16px;margin-bottom:12px}
+.tg header svg{width:28px;height:28px;flex:none}.tg header h3{margin:0;color:#fff;font-size:20px}.tg header small{color:#fff;font-size:12px;opacity:.9}
+.tg .prix strong{color:var(--c)}.tg .note{margin:0 6px 10px}
+:root[data-theme=dark] .tg{--bg:#111a2c}:root[data-theme=dark] .tg .prix strong{color:#fff}
